@@ -1,0 +1,524 @@
+[
+  {
+    "id": "f32d0ab5-acf6-418a-b050-51dd948b5a2b",
+    "image_url": "http://localhost:5000/uploads/1778220255657-fccc9168-746a-40ab-9935-c218b26f0a7e.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.724Z"
+  },
+  {
+    "id": "237a4622-9168-4e16-b12d-b733b01a5d76",
+    "image_url": "http://localhost:5000/uploads/1778220255658-2860cdbe-2443-46b4-8ff4-53f01e5d7d6d.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.728Z"
+  },
+  {
+    "id": "84515e73-48c4-4f6a-881a-488e15319903",
+    "image_url": "http://localhost:5000/uploads/1778220255668-b7ceeae7-34ba-4a54-8064-caf27c8892e1.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.731Z"
+  },
+  {
+    "id": "a6d5474e-6fd1-4546-8f45-f2abc230be58",
+    "image_url": "http://localhost:5000/uploads/1778220255672-e417b1fc-2082-4d9f-9edf-f4229f4fdc45.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.734Z"
+  },
+  {
+    "id": "4f9ea5fd-2db6-4b30-94b5-736bab33b44a",
+    "image_url": "http://localhost:5000/uploads/1778220255675-eeb30478-c355-452c-936c-f0e5723957cd.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.737Z"
+  },
+  {
+    "id": "9c86fe98-64b8-4a1c-a3f5-006906e3c93e",
+    "image_url": "http://localhost:5000/uploads/1778220255680-cfc49afe-ad0b-445d-ac0b-65dcaee7ce1c.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.740Z"
+  },
+  {
+    "id": "021b5edf-0524-44e7-8e29-217e1ae24bc4",
+    "image_url": "http://localhost:5000/uploads/1778220255685-56f28b59-8908-4dae-af3d-f9ddfc50c71c.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.742Z"
+  },
+  {
+    "id": "fd4550e8-815d-4e56-9356-74d8cdd2f22d",
+    "image_url": "http://localhost:5000/uploads/1778220255686-dc3627e4-e4ac-47ad-b763-b68a4664c892.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.745Z"
+  },
+  {
+    "id": "7f7b04d4-1213-4bd1-ac37-5742fcbde11e",
+    "image_url": "http://localhost:5000/uploads/1778220255686-3239bb07-328c-4502-854b-68040b6f0448.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:04:15.747Z"
+  },
+  {
+    "id": "c9f8700e-062b-40dc-8bc5-a8e34739c187",
+    "image_url": "http://localhost:5000/uploads/1778220209158-baef8129-09b1-492f-8f8f-60692e248316.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:03:29.164Z"
+  },
+  {
+    "id": "2c69e115-0e32-4f15-9bb5-0c99a04529d3",
+    "image_url": "http://localhost:5000/uploads/1778220209158-8dc5f8c2-b88a-4501-9f8e-467836483c33.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:03:29.168Z"
+  },
+  {
+    "id": "cc3d653e-02fe-4e98-9b3b-ad49e3a0b548",
+    "image_url": "http://localhost:5000/uploads/1778220209158-79540125-afa3-4727-a35d-d5d535b5d42d.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:03:29.176Z"
+  },
+  {
+    "id": "bf383c0f-cace-4403-bd28-ffccd7c44eea",
+    "image_url": "http://localhost:5000/uploads/1778220209158-cb0ed47c-54d9-4a6f-9cc3-008819e60d35.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:03:29.178Z"
+  },
+  {
+    "id": "20ce4300-eaae-4bec-a0b2-78064d17e4e0",
+    "image_url": "http://localhost:5000/uploads/1778220209158-316ea8a9-2177-4998-9a68-2d002909a018.jpg",
+    "label": "Batik Solo",
+    "created_at": "2026-05-08T06:03:29.179Z"
+  },
+  {
+    "id": "017ac649-063e-44f7-83ca-1435cd14a854",
+    "image_url": "http://localhost:5000/uploads/1778210342822-3d753d79-cc32-4ad4-a74d-ac743c45fa32.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.865Z"
+  },
+  {
+    "id": "a1f49ba4-f102-4ccf-abd4-541f1b05840d",
+    "image_url": "http://localhost:5000/uploads/1778210342823-27c671e7-55c9-4d7d-b024-e4ce519f82eb.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.867Z"
+  },
+  {
+    "id": "84740ed7-33b9-40cc-ad9a-da314855b42d",
+    "image_url": "http://localhost:5000/uploads/1778210342832-d89cef52-a757-44d2-b8b2-4db10cbc092a.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.876Z"
+  },
+  {
+    "id": "eb5148ce-8a2d-4090-9e57-49aa91c83d41",
+    "image_url": "http://localhost:5000/uploads/1778210342834-e4eb6559-7e1c-4d12-b728-4259a61e3644.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.879Z"
+  },
+  {
+    "id": "e2c8370b-f3bc-407f-a7c0-6fe23c8a8d83",
+    "image_url": "http://localhost:5000/uploads/1778210342835-30b5898a-e0ba-47fd-837c-e3038c887f54.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.880Z"
+  },
+  {
+    "id": "a0b021b2-b2d4-4e90-ac52-9c4b5487ebac",
+    "image_url": "http://localhost:5000/uploads/1778210342835-8a63b384-bd4a-4102-9ead-8ddcd2c68c2a.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.881Z"
+  },
+  {
+    "id": "cc59f62c-d463-4dde-ad33-7dd183f51cb3",
+    "image_url": "http://localhost:5000/uploads/1778210342837-b9373731-704b-430e-98e8-28ea2285aae7.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.882Z"
+  },
+  {
+    "id": "0a7a133b-1443-4b0c-9603-d13a90fabb9b",
+    "image_url": "http://localhost:5000/uploads/1778210342837-cfe7b44d-0d7f-4edf-bc35-2c280b365ce2.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.883Z"
+  },
+  {
+    "id": "cd6299ee-84fc-44a4-80c8-0364fff41b89",
+    "image_url": "http://localhost:5000/uploads/1778210342837-0c3b13e3-a417-43db-af89-8f0f57774448.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.884Z"
+  },
+  {
+    "id": "a387f703-afcb-41bf-be1d-0ad724e3fd3b",
+    "image_url": "http://localhost:5000/uploads/1778210342839-d0cb49e4-427a-4331-803d-adf84aedf27f.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.885Z"
+  },
+  {
+    "id": "0ed0aa98-a2f9-4e48-b682-3ad5998107b1",
+    "image_url": "http://localhost:5000/uploads/1778210342840-b4979362-2fdc-468d-9dc1-60e9d59ef65a.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.887Z"
+  },
+  {
+    "id": "84165089-29b5-4b65-abb9-89a70fb291e1",
+    "image_url": "http://localhost:5000/uploads/1778210342841-0703caa0-de4b-458e-9c8e-6ec9ec2cdb41.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.888Z"
+  },
+  {
+    "id": "9046062e-9ef4-4fd1-9be6-ee1390546406",
+    "image_url": "http://localhost:5000/uploads/1778210342842-0b80133f-1889-45cf-8db8-d339adb9f761.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.889Z"
+  },
+  {
+    "id": "316bf79b-5649-4c60-9855-e1e341005d69",
+    "image_url": "http://localhost:5000/uploads/1778210342843-a82f9616-67ca-4238-bb6b-6800073f48c2.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.890Z"
+  },
+  {
+    "id": "7bf46d03-acd0-47cf-92dc-5ecd09bb307f",
+    "image_url": "http://localhost:5000/uploads/1778210342843-4b6283dc-211d-4d08-8461-9c5e15699eb8.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.891Z"
+  },
+  {
+    "id": "75f025b4-5e00-4bd5-be49-87acb1a0d689",
+    "image_url": "http://localhost:5000/uploads/1778210342845-b3c4298c-ffbe-4287-a197-1c6364182363.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.892Z"
+  },
+  {
+    "id": "8d4d4080-f030-4b7c-af7a-e73bf8c88727",
+    "image_url": "http://localhost:5000/uploads/1778210342846-eb9c3c96-d1a7-4db4-8feb-7c6779f1ab36.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.894Z"
+  },
+  {
+    "id": "8a407575-117a-4232-9e9f-542cb75934f1",
+    "image_url": "http://localhost:5000/uploads/1778210342846-eaadaaf5-73c5-4e1b-9cd3-fecf7d14d86d.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.895Z"
+  },
+  {
+    "id": "ac692164-03ad-4e6f-a29a-16451b21b8d3",
+    "image_url": "http://localhost:5000/uploads/1778210342847-f48de1fb-7989-4579-888f-4023dfec85e8.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.897Z"
+  },
+  {
+    "id": "f9b8ffee-03cb-4ae9-b5a0-d51d43201ff8",
+    "image_url": "http://localhost:5000/uploads/1778210342848-12d1e4be-c3f9-4c71-9a45-84870232e41a.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.898Z"
+  },
+  {
+    "id": "65e40219-b832-4073-853a-f7824eaa8a49",
+    "image_url": "http://localhost:5000/uploads/1778210342848-cb6ee52e-7118-4aca-be4f-bdbe1e82575a.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.899Z"
+  },
+  {
+    "id": "0442bfb8-3ce0-4836-b0ef-bc11c48cd3e4",
+    "image_url": "http://localhost:5000/uploads/1778210342849-a5d35f6f-36fe-44e5-99c6-305ebb86ba51.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.900Z"
+  },
+  {
+    "id": "23228777-69a8-45ea-9682-9f680a0c37f3",
+    "image_url": "http://localhost:5000/uploads/1778210342849-ac83441b-ad81-4163-9da9-0148e46e1595.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.902Z"
+  },
+  {
+    "id": "3443fda6-bbb7-4c04-b98c-c6852adf19fa",
+    "image_url": "http://localhost:5000/uploads/1778210342850-11352d52-6749-4e30-a9cf-597ab5fb68f4.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.903Z"
+  },
+  {
+    "id": "5d9a0e49-d726-4bdd-8359-93cd39b81cf4",
+    "image_url": "http://localhost:5000/uploads/1778210342850-728c6520-91c0-4a71-9ad6-1c87182e6c68.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.904Z"
+  },
+  {
+    "id": "47c2d957-e755-4103-baea-5a8a8ee1c620",
+    "image_url": "http://localhost:5000/uploads/1778210342851-5613381b-765a-4794-a4c8-901f35c66cc1.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.905Z"
+  },
+  {
+    "id": "2c64231c-3513-4881-8d62-e758c128876f",
+    "image_url": "http://localhost:5000/uploads/1778210342854-192c98e9-6a71-4899-80a4-9783dc57b8ec.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.906Z"
+  },
+  {
+    "id": "67dacb9b-f836-490e-b153-6c81f83f0914",
+    "image_url": "http://localhost:5000/uploads/1778210342856-c7b62313-572a-4e0b-b6ba-208d8610ca67.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.908Z"
+  },
+  {
+    "id": "9c7fc972-5474-4117-a330-1d6711da2372",
+    "image_url": "http://localhost:5000/uploads/1778210342856-d362e8ce-67b6-4ca3-ab3a-80a524c0a374.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.909Z"
+  },
+  {
+    "id": "bc433088-8b18-41fb-b967-ca47b5f7a659",
+    "image_url": "http://localhost:5000/uploads/1778210342860-15258784-3613-4f3d-bace-99c09ce715b3.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.910Z"
+  },
+  {
+    "id": "e85f6ba1-8785-4a4f-9af0-139d456a265d",
+    "image_url": "http://localhost:5000/uploads/1778210342860-c8471a7a-b7d1-4481-83d4-a03107dfe95f.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.911Z"
+  },
+  {
+    "id": "b625f4c2-256e-404a-84a2-5dd29da887e0",
+    "image_url": "http://localhost:5000/uploads/1778210342862-a9d28cdb-3f4f-4155-a3c0-7781d9fd7b12.jpg",
+    "label": "Sumatra Utara Boras",
+    "created_at": "2026-05-08T03:19:02.912Z"
+  },
+  {
+    "id": "159f2340-8797-4895-8646-b98a3e33913c",
+    "image_url": "http://localhost:5000/uploads/1778209756083-4fd4c913-b942-4888-8a60-83fdf4740d0d.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.121Z"
+  },
+  {
+    "id": "f3758782-f41f-4daa-bb26-dc01bfb6d11a",
+    "image_url": "http://localhost:5000/uploads/1778209756089-3c88f224-fdc0-49fb-a607-735f3c825753.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.123Z"
+  },
+  {
+    "id": "02177614-0c88-440d-a08a-653ff508d344",
+    "image_url": "http://localhost:5000/uploads/1778209756090-3382592c-c47a-405e-93c6-d47a590a986e.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.124Z"
+  },
+  {
+    "id": "6188ec6a-159d-45ba-ab31-a6ef03495ed7",
+    "image_url": "http://localhost:5000/uploads/1778209756090-aeacf30b-21ba-42e8-8b41-f1505667067c.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.125Z"
+  },
+  {
+    "id": "3545efad-f161-428c-afe9-f82f31033a26",
+    "image_url": "http://localhost:5000/uploads/1778209756092-220cb916-7eaf-4b53-b4a1-4c5cf7fcff0e.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.127Z"
+  },
+  {
+    "id": "fceb4614-0acf-4a39-904c-8736a8651f68",
+    "image_url": "http://localhost:5000/uploads/1778209756093-59059a24-d6e1-4656-826e-7bd3c09585a3.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.128Z"
+  },
+  {
+    "id": "bf01754a-e031-40a5-a149-e5da745fa3e6",
+    "image_url": "http://localhost:5000/uploads/1778209756096-793d23db-7fd3-4130-b345-1bff009bf127.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.129Z"
+  },
+  {
+    "id": "ecd717ae-6725-42ef-b48f-1128c67ccb2f",
+    "image_url": "http://localhost:5000/uploads/1778209756097-7189fb6a-d4db-45c1-bd59-7e16fe90e9db.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.130Z"
+  },
+  {
+    "id": "d2406111-3629-4be1-bcb8-c447df2489ee",
+    "image_url": "http://localhost:5000/uploads/1778209756098-1cc0a5c1-c722-407e-ab59-1c67dab0294a.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.131Z"
+  },
+  {
+    "id": "16a1a470-8439-4276-947d-3e9cb7de4532",
+    "image_url": "http://localhost:5000/uploads/1778209756098-f5fd6f89-09f0-4258-8e7b-db7a66876a6a.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.132Z"
+  },
+  {
+    "id": "ca3f78fe-0015-430c-91ae-ae549c47fa66",
+    "image_url": "http://localhost:5000/uploads/1778209756100-cd6b4c78-d46e-4266-8b8f-3fd6530bee8d.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.133Z"
+  },
+  {
+    "id": "7eceb7b8-2c53-463a-9b7e-70b8075dddb4",
+    "image_url": "http://localhost:5000/uploads/1778209756101-b7589445-6ee9-4d80-996a-8783768e43ab.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.134Z"
+  },
+  {
+    "id": "7fb3f047-0bba-4d48-9bee-4240b12cf0f9",
+    "image_url": "http://localhost:5000/uploads/1778209756102-e8e3312c-b12b-43cd-90b8-8b53e9d8569e.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.135Z"
+  },
+  {
+    "id": "06373c21-9a56-415e-9924-5ff63f6cd82a",
+    "image_url": "http://localhost:5000/uploads/1778209756103-24c1711d-29aa-4bb8-a7a0-ab3cc8449e21.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.136Z"
+  },
+  {
+    "id": "3a753ac5-8796-4e1f-a780-d2cb9b737256",
+    "image_url": "http://localhost:5000/uploads/1778209756104-83622f51-c7fa-41b5-bd82-b0e290efb07c.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.137Z"
+  },
+  {
+    "id": "2530d015-6a1e-4be0-a5ca-f33608099998",
+    "image_url": "http://localhost:5000/uploads/1778209756104-83ab3eb5-31a3-4ac7-bca6-a368e542280d.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.138Z"
+  },
+  {
+    "id": "dbc65026-7f68-4ac3-9c23-c00eef982d24",
+    "image_url": "http://localhost:5000/uploads/1778209756104-4bd8ec8d-8a8e-477e-9b59-388213384b7d.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.140Z"
+  },
+  {
+    "id": "f0a7762f-8de5-4e14-9e8c-d29361ec846d",
+    "image_url": "http://localhost:5000/uploads/1778209756104-ca14751e-8577-48c0-a620-e8f0412c037f.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.141Z"
+  },
+  {
+    "id": "240c6dd9-ddff-4596-8ec2-912efe397b2e",
+    "image_url": "http://localhost:5000/uploads/1778209756105-bc9a75b7-7cda-428b-aa5b-76eb8ec09871.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.142Z"
+  },
+  {
+    "id": "60ff8215-d796-4d7a-aa24-acc6872fd3dc",
+    "image_url": "http://localhost:5000/uploads/1778209756105-1ab8afb7-1587-4d88-9ef2-420b88c0b2b0.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.143Z"
+  },
+  {
+    "id": "bf6a1823-9a5e-498a-b246-079647a3ee97",
+    "image_url": "http://localhost:5000/uploads/1778209756105-a4f3150c-1b98-42b3-90e1-377bcb71f4ed.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.144Z"
+  },
+  {
+    "id": "ef4e4b4b-da70-4bbb-a8d8-dd4a551d475f",
+    "image_url": "http://localhost:5000/uploads/1778209756105-9d1f1ec2-fb72-4df5-b027-86a06dc5be88.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.145Z"
+  },
+  {
+    "id": "856b5551-6cd1-4faf-a145-441a686ff981",
+    "image_url": "http://localhost:5000/uploads/1778209756107-c566d24c-f726-45ae-a6bc-e8d3cc94b3e9.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.146Z"
+  },
+  {
+    "id": "8e6723bd-05b2-495c-ae5e-af7fd95682c5",
+    "image_url": "http://localhost:5000/uploads/1778209756108-16b9036c-ade0-40af-9f3c-905bc28edee0.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.148Z"
+  },
+  {
+    "id": "427eeac0-9393-49ee-a390-06af99d0a4fa",
+    "image_url": "http://localhost:5000/uploads/1778209756108-28c3c9ae-e040-4916-82f9-bffeab0b7f23.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.149Z"
+  },
+  {
+    "id": "61b0805a-4115-4b35-8aed-2b456ad7a97a",
+    "image_url": "http://localhost:5000/uploads/1778209756108-65478819-92fd-4c54-84af-8a38e9615146.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.150Z"
+  },
+  {
+    "id": "3873e064-b597-45b4-9677-755f5650fdff",
+    "image_url": "http://localhost:5000/uploads/1778209756109-570b78bd-bd4e-468d-9752-3ca939b765d4.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.151Z"
+  },
+  {
+    "id": "59500936-6d9e-4ff4-80b9-cac524e3d241",
+    "image_url": "http://localhost:5000/uploads/1778209756109-0c1f4cea-ee48-4cd5-88db-2244c09b9d16.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.152Z"
+  },
+  {
+    "id": "d42a0324-b795-43e3-92e8-38bd11c6e263",
+    "image_url": "http://localhost:5000/uploads/1778209756109-75f13b2e-9f05-4c8b-91d1-3d57942a89e5.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.152Z"
+  },
+  {
+    "id": "24b5d3db-8a2a-462e-9114-84fdb71d9adf",
+    "image_url": "http://localhost:5000/uploads/1778209756109-eb477b82-f427-40ea-93ad-3e62e45facc3.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.154Z"
+  },
+  {
+    "id": "a1832d58-29ff-4faa-a177-e6213815307c",
+    "image_url": "http://localhost:5000/uploads/1778209756109-4fc6cb4d-2e80-4433-811d-410c081582f1.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.155Z"
+  },
+  {
+    "id": "1d161faa-addb-43af-ae61-536d90340cd5",
+    "image_url": "http://localhost:5000/uploads/1778209756109-88c31779-e419-476b-b892-18299ba2946a.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.156Z"
+  },
+  {
+    "id": "43f7d188-0f3c-41ee-9ba4-7886aa728111",
+    "image_url": "http://localhost:5000/uploads/1778209756110-d0af24fd-82b7-45cc-937e-f62bf0ebd0fa.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.157Z"
+  },
+  {
+    "id": "9f5fefe7-2487-40e7-b732-32fce7a4481c",
+    "image_url": "http://localhost:5000/uploads/1778209756110-6b3eef27-959d-4e59-9b7f-2b10ee0c68d3.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.158Z"
+  },
+  {
+    "id": "435a0fa7-1e29-4a11-8c79-2b8d58c4342f",
+    "image_url": "http://localhost:5000/uploads/1778209756112-34b939f7-f8b4-4dcc-a112-59b7142430aa.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.159Z"
+  },
+  {
+    "id": "737cc7f8-fedf-4fd1-9708-8900035e975f",
+    "image_url": "http://localhost:5000/uploads/1778209756113-70eb245c-6cb6-47f1-b61b-91421b4cb2ed.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.160Z"
+  },
+  {
+    "id": "1f59d609-6317-46ee-bc21-1d52db2bd197",
+    "image_url": "http://localhost:5000/uploads/1778209756113-5b62e449-8bb7-4e27-9d9c-9986556e4f6f.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.161Z"
+  },
+  {
+    "id": "777bcc59-dbda-4d20-98d6-5d0ba38e14ed",
+    "image_url": "http://localhost:5000/uploads/1778209756115-a9dc61b5-64e5-4658-94a5-d5f38790e3d6.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.162Z"
+  },
+  {
+    "id": "e1834792-7f7c-416a-952e-d8738adb0398",
+    "image_url": "http://localhost:5000/uploads/1778209756116-0e8cfdd2-481b-467c-b4f6-0adbef5704c6.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.164Z"
+  },
+  {
+    "id": "796fd88f-3ae7-457d-9c13-35f5f79becd1",
+    "image_url": "http://localhost:5000/uploads/1778209756117-70751166-69e4-4e8b-8286-6138c3d206f0.jpg",
+    "label": "Batik Sulawesi Bagian Selatan",
+    "created_at": "2026-05-08T03:09:16.165Z"
+  },
+  {
+    "id": "3f84bfa7-942f-49a9-8194-916be425fb24",
+    "image_url": "http://localhost:5000/uploads/1777796319090-2bb12aab-6e9c-4fad-a7c4-29f4be19049c.jpg",
+    "label": "Batik Sulawesi Selatan",
+    "created_at": "2026-05-03T08:18:39.096Z"
+  }
+]

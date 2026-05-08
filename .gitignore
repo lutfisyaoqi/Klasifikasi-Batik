@@ -1,0 +1,17 @@
+node_modules/
+frontend/node_modules/
+ml_service/__pycache__/
+ml_service/model.h5
+ml_service/metrics.json
+backend/uploads/
+.DS_Store
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.env
+ml_service/venv/
